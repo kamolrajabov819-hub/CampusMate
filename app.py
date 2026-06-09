@@ -10,6 +10,15 @@ st.set_page_config(
 st.title("CampusMate")
 st.caption("A local FAQ companion for Zhejiang University of Technology.")
 
+st.markdown("""
+**Developed by:**
+* Yahya Moutalib / 312025710015
+* Kabyl Nursultan / 312025710005
+* Rajabov Kamoliddin / 312025724007
+* Assil Mohamed harrazi / 312025710008
+* Mammet / 312025710003
+""")
+
 @st.cache_resource
 def initialize_bot():
     return AdvancedCampusMate('faq_dataset.csv')
